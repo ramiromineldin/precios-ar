@@ -1,0 +1,7 @@
+data/
+*.zip
+*.duckdb
+.env
+.venv/
+__pycache__/
+.DS_Store
